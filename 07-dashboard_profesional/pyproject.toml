@@ -1,0 +1,14 @@
+[project]
+name = "07-dashboard-profesional"
+version = "0.1.0"
+description = "Project from https://youtu.be/kUbLhVI6Lms?si=ZzjdmCM4PiZ4kcn0"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "plotly>=6.4.0",
+    "seaborn>=0.13.2",
+    "streamlit>=1.51.0",
+]
